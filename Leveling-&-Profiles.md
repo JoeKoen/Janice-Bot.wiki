@@ -79,3 +79,23 @@ Valid Profile Sections: exp, badge, info, all
 
 Progress Bar: exp, badge (badge is the color behind the progress bar.)
 Info: The color where Rank, Level, Balance are at. Also the light shaded color behind the middle text.
+
+## Profile Info and Title
+`j/lvlset profile <text>`
+
+Valid Text is: info, title
+
+`j/lvlset profile info What ever you want here`
+
+`j/lvlset profile title Your short title here`
+
+***
+
+## Leader Boards
+You can check ranks and rep using the top.
+
+`j/top`
+
+To see rep use 
+
+`j/top -rep`
