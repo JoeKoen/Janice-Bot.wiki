@@ -49,6 +49,4 @@ and
 [color] being `default`, `hex`, `white`
 
 You may get hexcodes from this site: http://www.w3schools.com/colors/colors_picker.asp
-
-
-
+The hex method will look like `j/lvlset levelup color info #6699ff`
