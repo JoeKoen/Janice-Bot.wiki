@@ -4,26 +4,29 @@
 Banning members is easy and simple yes, you can right click their name and click ban, but if you just want to ban them for a few days, this commands will help.
 
 With the command `j/ban` you will be able to ban any member below the moderation role.
-> j/ban <user> [days] [reason]
+
+`j/ban <user> [days] [reason]`
 
 If days is not a number, it's treated as the first word of the reason.
 Minimum 0 days, maximum 7 days. Defaults to 0.
 
 ## Kicking members
 If you want to kick a user, you can use the follow command
-> j/kick <user>
+`j/kick <user>`
 
 This will simply kick the member, if you want to have a reason for the kick, made into logs you can use
-> j/kick <user> [reason]
+
+`j/kick <user> [reason]`
 
 ## Quick edit roles
 If you want to edit role colors or role names, this will make it easier for you, if you are on mobile.
-The main command
-> j/editrole
+
+The main command being `j/editrole`
 
 ### Role Colors
 You can use the sub commands `color` (`colour` is also accepted) or `name` to edit those values.
-> j/editrole color <rolename> <value>
+
+`j/editrole color <rolename> <value>`
 
 Use double quotes if the role contains spaces.
 Colors must be in hexadecimal format.
@@ -31,15 +34,25 @@ Colors must be in hexadecimal format.
 http://www.w3schools.com/colors/colors_picker.asp
 
 Examples:
-> j/editrole color "Server Owner" #ff0000
 
-> j/editrole color Test #ff9900
+`j/editrole color "Server Owner" #ff0000`
+
+`j/editrole color Test #ff9900`
 
 ### Role Names
-> j/editrole name <role> <name>
+`j/editrole name <role> <name>`
 
 Edits a role's name
 
 Use double quotes if the role or the name contain spaces.
 Examples:
-> !editrole name "The Owner" Commander
+`j/editrole name "The Owner" Commander`
+
+## Muting Members
+You can mute members to stop them fro, being annoying.
+
+`j/mute <user> [reason]`
+
+Defaults to channel if server flag not used
+
+`j/mute server <user> [reason]` will server mute them.
