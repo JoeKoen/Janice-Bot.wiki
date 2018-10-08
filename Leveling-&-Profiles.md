@@ -69,3 +69,13 @@ You may use you own background by using the command below
 
 <url_here> being a custom .jpg, or .png img url. Nothing more then 7.5MB in size. and must be greater then 300px 1:1 in size.
 
+### Setting profile Colors
+Base command 
+
+`j/lvlset profile color <profile_section> <color>`
+
+
+Valid Profile Sections: exp, badge, info, all
+
+Progress Bar: exp, badge (badge is the color behind the progress bar.)
+Info: The color where Rank, Level, Balance are at. Also the light shaded color behind the middle text.
