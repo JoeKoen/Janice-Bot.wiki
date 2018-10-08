@@ -40,8 +40,10 @@ Valid Platforms: hitbox, mixer, picarto, twitch
 
 **To remove a notification alert run the same command again like when you added them**
 
-To stop **all** alerts
+To stop **all** alerts `j/streamalert stop` will stop all alerts.
 
-`j/streamalert stop`
+If you want the word to be spread when a user is a live, you may use the command below
 
-Will stop all alerts.
+`j/streamset mention <mention_type>`
+
+Valid Mention Types: everyone, here, none
