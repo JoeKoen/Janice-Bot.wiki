@@ -55,10 +55,19 @@ Examples:
 ***
 
 ## Muting Members
-You can mute members to stop them fro, being annoying.
+You can mute members to stop them from, being annoying.
 
 `j/mute <user> [reason]`
 
 Defaults to channel if server flag not used
 
 `j/mute server <user> [reason]` will server mute them.
+
+***
+
+## Checking name changes
+Want to see what other names/nicks a user used?
+You can use the command
+`j/names <user>`
+
+`<user>` accepts `@name` `"name#0293"` `012345678901234`
