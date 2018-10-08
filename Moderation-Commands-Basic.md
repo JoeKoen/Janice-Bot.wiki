@@ -67,7 +67,9 @@ Defaults to channel if server flag not used
 
 ## Checking name changes
 Want to see what other names/nicks a user used?
+
 You can use the command
+
 `j/names <user>`
 
 `<user>` accepts `@name` `"name#0293"` `012345678901234`
