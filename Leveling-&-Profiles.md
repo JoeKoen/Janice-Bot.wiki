@@ -48,3 +48,7 @@ and
 
 [color] being `default`, `hex`, `white`
 
+You may get hexcodes from this site: http://www.w3schools.com/colors/colors_picker.asp
+
+
+
