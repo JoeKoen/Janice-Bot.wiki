@@ -12,6 +12,7 @@ Minimum 0 days, maximum 7 days. Defaults to 0.
 
 ## Soft Ban Members
 With the command below
+
 `j/softban <user> [reason]`
 
 You can `kick` a member, removing 1 days of messages.
