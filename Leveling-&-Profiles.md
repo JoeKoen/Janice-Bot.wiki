@@ -7,6 +7,7 @@ You can start setting up by using the command below
 `j/lvladmin`
 
 ## lvladmin Settings / Commands
+### These commands needs the Admin Role to edit
 
 ### Alerts
 To toggle alerts use the command below
