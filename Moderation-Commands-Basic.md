@@ -21,6 +21,7 @@ If you want to edit role colors or role names, this will make it easier for you,
 The main command
 > j/editrole
 
+### Role Colors
 You can use the sub commands `color` (`colour` is also accepted) or `name` to edit those values.
 > j/editrole color <rolename> <value>
 
@@ -33,3 +34,12 @@ Examples:
 > j/editrole color "Server Owner" #ff0000
 
 > j/editrole color Test #ff9900
+
+### Role Names
+> j/editrole name <role> <name>
+
+Edits a role's name
+
+Use double quotes if the role or the name contain spaces.
+Examples:
+> !editrole name "The Owner" Commander
