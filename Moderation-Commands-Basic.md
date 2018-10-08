@@ -1,4 +1,5 @@
 # This page will explain the moderation commands.
+### These commands need the moderation role.
 
 ## Banning Members
 Banning members is easy and simple yes, you can right click their name and click ban, but if you just want to ban them for a few days, this commands will help.
