@@ -91,7 +91,7 @@ Valid Text is: info, title
 
 ***
 
-## Leader Boards
+## Leaderboards
 You can check ranks and rep using the top.
 
 `j/top`
