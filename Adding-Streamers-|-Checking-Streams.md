@@ -11,7 +11,13 @@ Follow these steps:
   3. Enter a name, set the OAuth Redirect URI to 'http://localhost', and
      select an Application Category of your choosing.
   4. Click 'Register', and on the following page, copy the Client ID.
-  5. Paste the Client ID into this command. Done!
+
+One you do those steps, and have your Client ID
+You may the command
+
+`j/streamset twitchtoken <token>`
+
+`<token>` being your copied ID.
 
 
 ## Check for Streamers online
