@@ -41,6 +41,8 @@ You can check your warns by using the command
 You can check user warns by using the command
 `j/bcheck <username>`
 
+**You'll be able to check warns easier on the webserver for it soon**
+
 ***
 
 # Reporting
