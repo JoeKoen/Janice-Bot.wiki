@@ -45,6 +45,8 @@ and
 
 <image_name> will be gotten from the command `j/backgrounds`.
 
+**custom backgrounds will come soon**
+
 ### color flag
 `j/lvlset levelup color info [color]`
 
@@ -52,3 +54,18 @@ and
 
 You may get hexcodes from this site: http://www.w3schools.com/colors/colors_picker.asp
 The hex method will look like `j/lvlset levelup color info #6699ff`
+
+## Profile Card Customizations
+### Customizing Background
+To customize your profile card background we will be using the methods below.
+
+To get a list of premade backgrounds use `j/backgrounds`
+
+`j/lvlset profile bg backgroundname`
+
+You may use you own background by using the command below
+
+`j/customcontent cbg custombg profile <url_here>`
+
+<url_here> being a custom .jpg, or .png img url. Nothing more then 7.5MB in size. and must be greater then 300px 1:1 in size.
+
