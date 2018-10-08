@@ -10,6 +10,8 @@ With the command `j/ban` you will be able to ban any member below the moderation
 If days is not a number, it's treated as the first word of the reason.
 Minimum 0 days, maximum 7 days. Defaults to 0.
 
+***
+
 ## Kicking members
 If you want to kick a user, you can use the follow command
 `j/kick <user>`
@@ -17,6 +19,8 @@ If you want to kick a user, you can use the follow command
 This will simply kick the member, if you want to have a reason for the kick, made into logs you can use
 
 `j/kick <user> [reason]`
+
+***
 
 ## Quick edit roles
 If you want to edit role colors or role names, this will make it easier for you, if you are on mobile.
@@ -47,6 +51,8 @@ Edits a role's name
 Use double quotes if the role or the name contain spaces.
 Examples:
 `j/editrole name "The Owner" Commander`
+
+***
 
 ## Muting Members
 You can mute members to stop them fro, being annoying.
