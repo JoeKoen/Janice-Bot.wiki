@@ -47,3 +47,10 @@ If you want the word to be spread when a user is a live, you may use the command
 `j/streamset mention <mention_type>`
 
 Valid Mention Types: everyone, here, none
+
+### Alert Autodelete
+If you want the message to auto delete, you can use the command below
+
+`j/streamset autodelete`
+
+Will toggle on/off of auto delete, on by default.
