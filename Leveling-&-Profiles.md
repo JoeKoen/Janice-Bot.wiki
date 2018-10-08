@@ -37,3 +37,14 @@ The main commands we will be using is
 and 
 
 `j/lvlset levelup color`
+
+### bg flag
+`j/lvlset levelup bg <image_name>`
+
+<image_name> will be gotten from the command `j/backgrounds`.
+
+### color flag
+`j/lvlset levelup color info [color]`
+
+[color] being `default`, `hex`, `white`
+
