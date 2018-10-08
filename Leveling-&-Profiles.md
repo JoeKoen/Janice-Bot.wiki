@@ -1,31 +1,39 @@
 Customize a User Profile from the bot.
 
-# Getting Started
-To get start using the leveling system, we will need to set it up.
+# Basic Commands
 
-## Admin Settings / Commands
-These commands needs the Admin Role to edit
+## User Info
+`j/lvlinfo`
+
+This command will show you your user info or a users info if there is username or id after the command.
+
+## User Rank
+`j/rank`
+
+This command will show you a smaller rank card of you, or a user ID.
+
+## Give a user a Rep point
+`j/rep`
+
+Will give a user a rep point. You may give rep once every 12 hours.
+
+## Profile
+`j/profile`
+
+This will show you your profile, or a userid you give.
 
 ***
 
-### Alert Toggle
-To toggle alerts use the command below
+# Customizing Your profile
+The base command we will be using is `j/lvlset`
 
-`j/lvladmin alerts`
+## Leveling Up Customizations
+You can customize your level up image using the guide below.
 
-### Lock Alerts to Channel
-To lock alerts to channel use the flag `lock`
+The main commands we will be using is 
 
-`j/lvladmin lock`
+`j/lvlset levelup bg`
 
-To disable single channel lock, run the same command again.
+and 
 
-Note: You must run the command in the channel you want to use.
-
-### Alert Mentions
-`j/lvladmin mention`
-
-This will toggle on/off mentions `@`ing the user. Default is On.
-
-
-
+`j/lvlset levelup color`
