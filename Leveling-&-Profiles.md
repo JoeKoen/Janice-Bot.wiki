@@ -13,9 +13,11 @@ This command will show you your user info or a users info if there is username o
 This command will show you a smaller rank card of you, or a user ID.
 
 ## Give a user a Rep point
-`j/rep`
+`j/rep user`
 
 Will give a user a rep point. You may give rep once every 12 hours.
+
+Rep is the heart on the profile
 
 ## Profile
 `j/profile`
