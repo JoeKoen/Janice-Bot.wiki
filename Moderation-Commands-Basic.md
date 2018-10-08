@@ -10,6 +10,14 @@ With the command `j/ban` you will be able to ban any member below the moderation
 If days is not a number, it's treated as the first word of the reason.
 Minimum 0 days, maximum 7 days. Defaults to 0.
 
+## Soft Ban Members
+With the command below
+`j/softban <user> [reason]`
+
+You can `kick` a member, removing 1 days of messages.
+
+**This will not ban them**
+
 ***
 
 ## Kicking members
@@ -72,4 +80,14 @@ You can use the command
 
 `j/names <user>`
 
-`<user>` accepts `@name` `"name#0293"` `012345678901234`
+`<user>` accepts `@name` - `"name#0293"` - `012345678901234`
+
+***
+
+## Rename Users
+On a mobile device? Well you can simply rename a user on mobile, easy.
+Use the command
+
+`j/rename <user>`
+
+You can rename the user easy.
