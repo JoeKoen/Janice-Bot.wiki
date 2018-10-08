@@ -33,6 +33,9 @@ You may the command
 ### Twitch
 `j/twitch <stream>`
 
+### YouTube
+Coming soon
+
 ## Add Stream Alerts
 `j/streamalert <platform> <username>`
 
