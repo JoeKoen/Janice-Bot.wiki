@@ -32,3 +32,16 @@ You may the command
 
 ### Twitch
 `j/twitch <stream>`
+
+## Add Stream Alerts
+`j/streamalert <platform> <username>`
+
+Valid Platforms: hitbox, mixer, picarto, twitch
+
+**To remove a notification alert run the same command again like when you added them**
+
+To stop **all** alerts
+
+`j/streamalert stop`
+
+Will stop all alerts.
