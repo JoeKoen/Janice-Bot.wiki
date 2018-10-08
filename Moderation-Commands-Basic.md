@@ -72,6 +72,11 @@ Defaults to channel if server flag not used
 
 `j/mute server <user> [reason]` will server mute them.
 
+## Unmute Members
+You can unmute a member by using the command
+
+`j/unmute <user>`
+
 ***
 
 ## Checking name changes
