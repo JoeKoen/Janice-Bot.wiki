@@ -62,3 +62,6 @@ You can report users by using the command below
 `j/report <username> [reason]`
 
 You can attach a image onto the report by uploading the image to the report, or adding the image link from discord by right clicking the image and click copy link, the image link must be the first thing in reason.
+
+***
+
