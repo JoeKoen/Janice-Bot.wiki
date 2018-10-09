@@ -43,6 +43,15 @@ You can check user warns by using the command
 
 **You'll be able to check warns easier on the webserver for it soon**
 
+## Editing / Removing Warns
+You can edit cases (warns) by using the command below.
+
+To edit a case: `j/case edit <case_number> <user> <reason>`
+
+To remove a case: `j/case delete <case_number> <user>`
+
+The <case_number> is found on the mod (bcheck)(#moderation-check-warns)
+
 ***
 
 # Reporting
