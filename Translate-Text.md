@@ -147,5 +147,5 @@ Valid Languages
 "Xhosa", "XH" 
 "Yiddish", "JI" 
 "Yoruba", "YO" 
-"Zulu", "ZU"]]
+"Zulu", "ZU"
 ```
