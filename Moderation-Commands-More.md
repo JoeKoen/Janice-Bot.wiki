@@ -50,7 +50,7 @@ To edit a case: `j/case edit <case_number> <user> <reason>`
 
 To remove a case: `j/case delete <case_number> <user>`
 
-The <case_number> is found on the mod (bcheck)(#moderation-check-warns)
+The <case_number> is found on the mod [bcheck](#moderation-check-warns)
 
 ***
 
