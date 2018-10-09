@@ -14,7 +14,7 @@ This will be fixed soon.
 You can reply to the user by using the bot if a user replies to the bot.
 
 You can use the command
-`j/modmail reply <user_id> Your reply message.
+`j/modmail reply <user_id> Your reply message.`
 
 Note: User ID is provided on the mail message.
 
