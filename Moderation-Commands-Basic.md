@@ -98,3 +98,7 @@ Use the command
 `j/rename <user>`
 
 You can rename the user easy.
+
+***
+
+[More commands](https://github.com/JoeKoen/Janice-Bot/wiki/Moderation-Commands-More)
