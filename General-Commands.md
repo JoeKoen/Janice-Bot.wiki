@@ -28,7 +28,7 @@ Shows users's informations
 `j/stopwatch`
 
 ## j/seen
-`j/seen <username` 
+`j/seen <username>` 
 
 Will show you when the user was last seen.
 
