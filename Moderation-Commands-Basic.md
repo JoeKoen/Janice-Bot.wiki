@@ -101,4 +101,10 @@ You can rename the user easy.
 
 ***
 
+## Sending a private message
+### Requires Mod Role
+You can send a message to user using this command `j/pm <user_name> Message here`
+
+This will not say who sent the message.
+
 [More commands](https://github.com/JoeKoen/Janice-Bot/wiki/Moderation-Commands-More)
